@@ -278,7 +278,7 @@ function render(){
   $('#tab-bk').setAttribute('aria-pressed',S.view==='bookings');
   $('#foot').innerHTML='<p>'+esc(t('demo'))+'</p><p>'+esc(t('priv'))+'</p>'+
     '<p class="frow"><span class="ver">'+VERSION+'</span><button type="button" class="lnk" data-share>🔗 '+esc(t('share'))+'</button><a class="lnk" href="?test=1">'+esc(t('tests'))+'</a></p>';
-  $('#app').innerHTML=S.view==='results'?viewResults():S.view==='bookings'?viewBookings():viewForm();
+  $('#main').innerHTML=S.view==='results'?viewResults():S.view==='bookings'?viewBookings():viewForm();
   if(!$('#ov').hidden)renderModal();
 }
 function toast(m){const e=$('#toast');e.textContent=m;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>{e.hidden=true},2400)}
